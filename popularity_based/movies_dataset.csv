@@ -1,0 +1,63 @@
+movie_id,title,genres,vote_average,vote_count,release_year
+1,The Dark Knight,Action|Crime|Drama,9.0,9800,1990
+2,Inception,Action|Sci-Fi|Thriller,8.8,9200,1997
+3,The Matrix,Action|Sci-Fi,8.7,8500,2004
+4,Gladiator,Action|Drama,8.5,7900,2011
+5,Mad Max: Fury Road,Action|Adventure|Sci-Fi,8.1,6500,2018
+6,John Wick,Action|Thriller,7.9,6100,1991
+7,Die Hard,Action|Thriller,8.2,5400,1998
+8,The Avengers,Action|Adventure|Sci-Fi,8.0,8800,2005
+9,Top Gun: Maverick,Action|Drama,8.3,7200,2012
+10,Spider-Man: Into the Spider-Verse,Action|Animation|Adventure,8.4,5900,2019
+11,The Hangover,Comedy,7.7,6300,1992
+12,Superbad,Comedy,7.6,5100,1999
+13,Groundhog Day,Comedy|Romance,8.0,4700,2006
+14,Home Alone,Comedy|Family,7.7,5600,2013
+15,The Grand Budapest Hotel,Comedy|Drama,8.1,4300,2020
+16,Dumb and Dumber,Comedy,7.3,3900,1993
+17,Bridesmaids,Comedy|Romance,6.8,3600,2000
+18,The Truman Show,Comedy|Drama,8.2,6200,2007
+19,School of Rock,Comedy|Music,7.2,3300,2014
+20,Paddington 2,Comedy|Family,7.8,2900,2021
+21,Titanic,Drama|Romance,7.9,11000,1994
+22,The Notebook,Drama|Romance,7.8,6900,2001
+23,Pride & Prejudice,Drama|Romance,7.8,5200,2008
+24,La La Land,Drama|Music|Romance,8.0,6100,2015
+25,Before Sunrise,Drama|Romance,8.1,2700,2022
+26,Pretty Woman,Comedy|Romance,7.1,4800,1995
+27,A Star Is Born,Drama|Music|Romance,7.6,4400,2002
+28,Me Before You,Drama|Romance,7.4,4100,2009
+29,About Time,Comedy|Drama|Romance,7.8,3800,2016
+30,Eternal Sunshine of the Spotless Mind,Drama|Romance|Sci-Fi,8.3,5700,2023
+31,The Conjuring,Horror|Mystery|Thriller,7.5,6800,1996
+32,Get Out,Horror|Mystery|Thriller,7.7,7400,2003
+33,A Quiet Place,Drama|Horror|Sci-Fi,7.5,5900,2010
+34,Hereditary,Horror|Mystery,7.3,4200,2017
+35,The Shining,Horror|Thriller,8.4,6500,1990
+36,It,Horror,7.3,5300,1997
+37,The Exorcist,Horror,8.1,3900,2004
+38,The Babadook,Drama|Horror,6.8,2400,2011
+39,Train to Busan,Action|Horror|Thriller,7.6,4600,2018
+40,The Ring,Horror|Mystery,7.1,3100,1991
+41,Se7en,Crime|Drama|Mystery|Thriller,8.6,8200,1998
+42,Shutter Island,Mystery|Thriller,8.2,7500,2005
+43,Gone Girl,Drama|Mystery|Thriller,8.1,7000,2012
+44,Knives Out,Comedy|Crime|Drama|Mystery,7.9,6800,2019
+45,The Silence of the Lambs,Crime|Drama|Thriller,8.6,7600,1992
+46,Prisoners,Crime|Drama|Mystery,8.1,5400,1999
+47,The Sixth Sense,Drama|Mystery|Thriller,8.2,6200,2006
+48,Zodiac,Crime|Drama|Mystery,7.7,4300,2013
+49,Memento,Mystery|Thriller,8.4,5100,2020
+50,The Girl with the Dragon Tattoo,Crime|Drama|Mystery,7.8,3900,1993
+51,Arrival,Drama|Sci-Fi,7.9,6400,2000
+52,Interstellar,Adventure|Drama|Sci-Fi,8.7,12000,2007
+53,The Martian,Adventure|Drama|Sci-Fi,8.0,7800,2014
+54,Blade Runner 2049,Drama|Mystery|Sci-Fi,8.0,5500,2021
+55,Jurassic Park,Adventure|Sci-Fi|Thriller,8.2,9000,1994
+56,WALL-E,Animation|Family|Sci-Fi,8.4,6200,2001
+57,Toy Story,Animation|Adventure|Comedy,8.3,8200,2008
+58,Finding Nemo,Animation|Adventure|Comedy,8.2,7600,2015
+59,Coco,Animation|Adventure|Family,8.4,5900,2022
+60,The Lion King,Animation|Adventure|Drama,8.5,8500,1995
+61,Spirited Away,Animation|Adventure|Family,8.6,7100,2002
+62,Up,Animation|Adventure|Comedy,8.3,6400,2009
